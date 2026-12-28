@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Expense Manager</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #059669;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1116;
+        --card: #121a22;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #10b981;
+        --border: #1f2937;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 36px auto;
+      padding: 32px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+    h1 { margin-top: 0; font-size: 1.9rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; color: var(--accent); }
+    p, li { color: var(--muted); }
+    .meta { font-size: 0.92rem; color: var(--muted); margin-bottom: 24px; }
+    code { background: rgba(5, 150, 105, 0.12); padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Expense Manager</h1>
+    <p class="meta">
+      <strong>Package Name:</strong> <code>com.pocketledger.app</code><br />
+      <strong>Effective Date:</strong> December 28, 2026
+    </p>
+
+    <p>
+      Expense Manager is built as an offline-first personal finance application. Your financial records belong strictly to you and remain on your device.
+    </p>
+
+    <h2>1. Information We Collect &amp; Store</h2>
+    <ul>
+      <li><strong>Financial Data (Local Only):</strong> Expenses, refunds, budgets, income plans, recurring bills, savings goals, categories, and optional receipt photos you enter are stored exclusively on your device inside an encrypted SQLCipher (AES-256) database. We do not operate servers that collect, view, or store your financial records.</li>
+      <li><strong>No Account Required:</strong> Expense Manager does not require registration, login, email address, phone number, or cloud sync.</li>
+      <li><strong>No Ads or Analytics Tracking:</strong> The app does not contain third-party advertising SDKs or behavioral analytics trackers.</li>
+    </ul>
+
+    <h2>2. Permissions &amp; Device Features Used</h2>
+    <ul>
+      <li><strong>Biometric Authentication (<code>USE_BIOMETRIC</code>):</strong> Used solely on-device via Android BiometricPrompt if you enable App Lock in Settings. Biometric data never leaves your device.</li>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used locally via Android WorkManager to remind you of scheduled recurring bills and budget thresholds.</li>
+      <li><strong>Google Play Billing (<code>BILLING</code> &amp; <code>INTERNET</code>):</strong> Used solely to process and verify the optional one-time Lifetime Pro purchase (<code>expense_manager_lifetime_199</code>) through Google Play Billing. Payment processing is handled directly by Google Play; we never receive or store your card or payment credentials.</li>
+    </ul>
+
+    <h2>3. Data Sharing &amp; Exports</h2>
+    <p>
+      We do not sell, rent, or share your personal or financial data with any third parties. Data leaves your device only when you explicitly choose to export an encrypted backup, CSV, HTML report, or PDF statement using Android's system share/save picker, or when Google Play Billing verifies your optional Lifetime Pro purchase.
+    </p>
+
+    <h2>4. Data Security &amp; Retention</h2>
+    <p>
+      All local data is encrypted with SQLCipher using a key protected by Android Keystore, and backups use AES-256-GCM encryption with a user-chosen password. You can delete all app data at any time from <strong>Settings &amp; Backup → Delete All Data</strong> or by uninstalling the app.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Expense Manager is a general-audience personal finance tool and does not knowingly collect personal information from children under 13.
+    </p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any updates will be published on this page with an updated effective date.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      For privacy questions or support, please open an issue on our GitHub repository:
+      <a href="https://github.com/sudesh24/ExpenseManager">github.com/sudesh24/ExpenseManager</a>.
+    </p>
+  </main>
+</body>
+</html>
